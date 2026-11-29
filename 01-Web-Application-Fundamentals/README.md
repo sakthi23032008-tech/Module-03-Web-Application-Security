@@ -30,3 +30,16 @@ Learning:
 - ETag helps identify a particular version of a resource.
 
 Tool Used: Chrome Developer Tools - Network Tab
+## Practical: Browser Cookies
+
+Website: https://www.google.com
+
+Observed Cookie:
+- Cookie Name: __Secure-1PSIDCC
+
+Learning:
+- Cookies are small pieces of data stored by the browser.
+- Websites use cookies to manage sessions and remember relevant information.
+- Cookie values may contain sensitive session information and should not be shared.
+
+Tool Used: Chrome Developer Tools - Application Tab

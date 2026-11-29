@@ -28,7 +28,12 @@ Identify → Test → Fix → Document
 9. Learning Notes
 
 ## Status
-Learning and practical implementation in progress.
+- Learning notes: Documented
+- OWASP Top 10: Concepts documented
+- Secure coding: Recommendations documented
+- Local web server practical: Completed
+- Vulnerability findings: None verified yet
+- Demo evidence: Pending
 
 ## Internship
 Codomax – Cybersecurity Internship

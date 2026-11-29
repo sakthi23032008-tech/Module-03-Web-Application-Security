@@ -1,13 +1,15 @@
-# Web Application Fundamentals
+## Practical: HTTP Request and Response
 
-This section covers the basic concepts of web application security.
+Website Tested: https://example.com/
 
-Topics:
-- How web applications work
-- HTTP request and response
-- Cookies
-- Sessions
-- Authentication
-- Authorization
+Observed Details:
+- Request URL: https://example.com/
+- Request Method: GET
+- Status Code: 304 Not Modified
 
-Status: Learning in Progress
+Learning:
+- GET is used to request information from a server.
+- HTTP status codes communicate the result of a request.
+- 304 Not Modified indicates that the cached resource can be reused.
+
+Tool Used: Chrome Developer Tools - Network Tab

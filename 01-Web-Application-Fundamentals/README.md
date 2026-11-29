@@ -55,3 +55,20 @@ Learning:
 - HttpOnly helps protect cookies from JavaScript access.
 - Secure ensures cookies are sent over secure HTTPS connections.
 - SameSite helps control cross-site cookie sending.
+## Authentication vs Authorization
+
+### Authentication
+Authentication verifies the identity of a user.
+
+Example:
+Logging into an account using a username and password.
+
+### Authorization
+Authorization determines what an authenticated user is allowed to access.
+
+Example:
+A student can view marks, while an admin can manage student records.
+
+### Key Difference
+- Authentication: Who are you?
+- Authorization: What are you allowed to access?

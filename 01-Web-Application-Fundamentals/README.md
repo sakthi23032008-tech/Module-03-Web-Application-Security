@@ -43,3 +43,15 @@ Learning:
 - Cookie values may contain sensitive session information and should not be shared.
 
 Tool Used: Chrome Developer Tools - Application Tab
+## Cookie Security Attributes
+
+Observed Cookie: __Secure-1PSIDCC
+
+- HttpOnly: Enabled
+- Secure: Enabled
+- SameSite: No value displayed
+
+Learning:
+- HttpOnly helps protect cookies from JavaScript access.
+- Secure ensures cookies are sent over secure HTTPS connections.
+- SameSite helps control cross-site cookie sending.

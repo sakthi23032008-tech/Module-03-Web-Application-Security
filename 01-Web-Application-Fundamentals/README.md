@@ -13,3 +13,20 @@ Learning:
 - 304 Not Modified indicates that the cached resource can be reused.
 
 Tool Used: Chrome Developer Tools - Network Tab
+## Practical: HTTP Response Headers
+
+Observed Response Headers:
+- Age: 13923
+- Allow: GET, HEAD
+- CF-Cache-Status: HIT
+- Server: cloudflare
+- Last-Modified: Wed, 25 Nov 2026 23:44:53 GMT
+- ETag: "6b0772f5-241"
+
+Learning:
+- Response headers provide additional information about the server response.
+- Cache headers help browsers and networks manage stored content.
+- Server headers may identify the server infrastructure.
+- ETag helps identify a particular version of a resource.
+
+Tool Used: Chrome Developer Tools - Network Tab
